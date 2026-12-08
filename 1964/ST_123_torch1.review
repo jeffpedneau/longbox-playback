@@ -13,9 +13,38 @@
   "release_week": 20,
   "cover_month": 8,
   "cover_year": 1964,
+  "review_date": "2023-07-20",
   "public_date": "2027-08-31",
   "weight": 0.5,
   "character": 12,
-  "grade": 0,
-  "story_title": "The Birth of the Beetle!"
+  "grade": 3,
+  "story_title": "The Birth of the Beetle!",
+  "appearances": [
+    {
+      "code": "beetle",
+      "types": ["villain"],
+      "milestone": [
+        { "type": "first" }
+      ]
+    },
+    {
+      "code": "ff_ben"
+    },
+    {
+      "code": "dorrieevans"
+    }
+  ],
+  "creators": {
+    "writers": ["stan"],
+    "pencils": ["burgos"],
+    "inkers": ["ayers"],
+    "cover": ["kirby", "brodsky", "goldberg"],
+    "notes": ["Carl Burgos was the first to ever draw the Human Torch back in the Golden Age of Comics"]
+  },
+  "cover_link": "https://static.wikia.nocookie.net/marveldatabase/images/0/02/Strange_Tales_Vol_1_123.jpg",
+  "plot_summary": "Johnny and Ben are observed in the Fantasti-Car on their way to a double date, by a \"master mechanic in a factory\" who's about to adopt a new identity - the Beetle!&nbsp; Over the next couple of pages, we see how his outfit is equipped with \"beetle grippers\" and wings to enhance his strength.\n\nHe heads out looking for his first adventure and targets the Thing and Human Torch, who unwisely are transporting Alicia and Dorrie Evans in the Fantasti-Car itself! (<i>Where were they thinking?</i>)&nbsp; The Beetle crashes in on their date and proceeds to trash the place, complete with their help, before flying off - it seems he really only wanted to make a splash this first time.\n\nHe actually <i>wants</i> the pair to follow him, so they oblige, and a relatively mundane battle ensues.&nbsp; He escapes again, and they finally track him down at the fairgrounds in Flushing, where more mundane action is shown.&nbsp; The Beetle continuously snatches money and throws it, either at the Torch, who is hesitant to burn it, or at the nearby crowds to get them to scramble for it, causing chaos.&nbsp; He's only interested in showing the world \"that the Beetle cannot be stopped!\"\n\nBut in their third encounter, Ben and Johnny finally catch him, and he's hauled away by the police.&nbsp; In the aftermath, on the last panel, we see a couple of figures commenting \"There go the greatest guys in the world, Carl!\"&nbsp; to which the other responds \"Aw, you're just prejudiced, Stan!\"",
+  "grade_one_liner": "FIXME - write something",
+  "subtitle": "FIXME - write something",
+  "review_text": "as the final editorial note calls out again, this story was illustrated by Carl Burgos, which the credits panel indicates was \"the first to draw the Torch 'way back in the Golden Age of Comics!\"&nbsp; Indeed, when he depicted the Torch, he drew him completely faceless, just as he did back in the Golden Age.\n\nAs nice as it might have been to welcome back an old acquaintance, the story itself was a major yawner, with the new Beetle character really only being a poor-man's Iron Man, the characterization relatively dull, the action unimaginative, all leading to a mostly \"Meh\" reaction.&nbsp; (I didn't realize that the Beetle hadn't appeared first in a Spider-Man comic until this moment - go figure.)\n\n[BOTTOM_LINE]\nThis story isn't even \"reader\" level quality and can be largely ignored.&nbsp; Probably its only lasting impact is that it's the first time that <i>Strange Tales</i> featured both the Torch <i>and</i> the Thing with relatively equal billing.&nbsp; My guess is that when Marvel first put out the FF, they figured (incorrectly) that it would be the Torch who would be most popular and structured solo adventures for him in these pages.&nbsp; But as time passed, the Thing's popularity as the <i>true</i> fan favorite of the group became evident, so they decided to add him to the mix.&nbsp; From this point on, I imagine we'll be seeing him appear in most every issue.&nbsp; (This is actually confirmed in the <i>Announcements</i> section of ASM #16, and the letter from Robert Metz, published in ST #129 even goes so far as to suggest that since Ben is the most interesting character in the FF, <i>he</i> should be the regular on the book, with the <i>Torch</i> being \"the occasional guest star.\"&nbsp; Heh, about as early a call for a <i>Marvel Two-In-One</i> feature as we've heard to date!)",
+  "highlight": "FIXME - write something"
 }

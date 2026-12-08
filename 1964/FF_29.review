@@ -13,8 +13,35 @@
   "release_week": 20,
   "cover_month": 8,
   "cover_year": 1964,
+  "review_date": "2023-07-20",
   "public_date": "2027-08-28",
   "weight": 1,
-  "grade": 0,
-  "story_title": "It Started on Yancy Street!"
+  "grade": 5,
+  "story_title": "It Started on Yancy Street!",
+  "appearances": [
+    {
+      "code": "watcher"
+    },
+    {
+      "code": "redghost",
+      "types": ["villain"]
+    },
+    {
+      "code": "superapes",
+      "types": ["villain"]
+    }
+  ],
+  "creators": {
+    "writers": ["stan"],
+    "pencils": ["kirby"],
+    "inkers": ["stone"],
+    "cover": ["kirby", "stone", "goldberg"]
+  },
+  "cover_link": "https://static.wikia.nocookie.net/marveldatabase/images/6/62/Fantastic_Four_Vol_1_29.jpg",
+  "plot_summary": "The FF are harassed on Yancy Street after responding to a report, but it seems the only reason they were summoned was so they could be heckled and attacked by the Yancy Streeters.&nbsp; The Torch even remarks \"Boy!&nbsp; If Spider-Man ever learns about this, I'll never hear the end of it!\"&nbsp; They return to HQ, with Reed thinking that perhaps one of their old enemies is behind the neighborhood gang's hostility towards them.\n\nThey decide to open their fan mail only to discover a booby-trapped package from the Yancy Streeters, suggesting that they're \"too chicken\" to go back there at midnight.&nbsp; But go back they do, only to encounter a gorilla!&nbsp; Then an orangutan strikes, and finally a baboon (hmm, this seems like the Red Ghost's doing...see [LINK:1963:FF_13|FF #13]) - and as they tangle with the three apes, Reed starts putting two and two together as well, and sure enough, the Red Ghost himself appears, apparently having escaped the Moon.&nbsp; So it <i>wasn't</i> the Yancy Street Gang after all!\n\nHaving captured the Torch and threatening to kill him, the rest of the FF are led to the Red Ghost's \"moon ship.\"&nbsp; And they blast off once again toward the Moon.&nbsp; Once there, the Red Ghost ejects them onto the \"airless surface of the desolate moon\" and only Sue's invisible force field provides momentary oxygen.&nbsp; But in a few moments, \"Think of all the frantic FF clubs that'll be goin' outta business!\"\n\nBut the Blue Area of the moon is nearby, and it has air, and the quarter blast through rock and finally emerge in a tunnel that contains such alien technology, Reed speculates it can only belong to the Watcher!&nbsp; And sure enough, an image of the Watcher appears to warn them.&nbsp; He's far away, observing something else at the moment, but they're free to take sanctuary here as long as they don't touch anything.\n\nBut Reed is smart enough to puzzle out some of the things, and soon a strange force reaches into space and hauls the Red Ghost's ship back to the Blue Area of the moon, and there, complete with air to breathe, the FF engage once again with him and his apes.&nbsp; A couple of pages of battle action ensue, with the Ghost eventually tracking Reed down inside the Watcher's house, before Sue enters and causes him to fall into an odd machine that Reed speculates is a \"matter transmitter,\" perhaps even one the Watcher might use to travel between galaxies.&nbsp; The Red Ghost could literally be <i>anywhere</i> now.\n\nThe apes take off in the moon ship, leaving the FF stranded, but at that moment, the Watcher reappears, and being allowed to at least ensure his own privacy, he transports the FF back to Yancy Street, where everything began...",
+  "grade_one_liner": "FIXME - write something",
+  "subtitle": "FIXME - write something",
+  "review_text": "not great.&nbsp; In fact, were it not for the initial couple of pages that made it seem like it was going to be an off-beat adventure featuring the Yancy Street Gang (and by the way, the cover is <i>fabulous</i> - praised also by Joe Hartlaub in his letter printed in FF #32), this would have been demoted closer to \"reader\" level.&nbsp; The last panel of page 11 marks the first time a photographic background is used in the FF, which Jack Kirby did occasionally going forward, and that too played a role in rescuing this issue from a worse rating - that was <i>well done</i>, and perhaps a novelty for its day.&nbsp; Indeed it got rave reviews by the fans in their published letters (see them in ish 32).\n\nBut the plot involving the Red Ghost never indicates how he convinced the apes to re-join his cause and once again obey him.&nbsp; The last we saw of them showed they were actually chasing the Red Ghost on the moon!&nbsp; Not one word of explanation that I remembered seeing, so a poor job there (this is also pointed out in a letter by George R. R. Martin in the letters page of FF #32, leading to a response that I cover in that issue's write-up).&nbsp; Also, the Watcher, despite being prominently featured on the cover, really plays no major role at all.&nbsp; His image appears to them once as a warning and then for real at the end to kick them back to Earth.&nbsp; Yeah, there are lots of whiz-bang advanced devices in his home that he's collected, but little else that adds anything meaningful to his backstory, so a wasted opportunity.\n\n[BOTTOM_LINE]\nThe last panel, with the editorial text \"Whether this ish is a hit or a flop remains to be seen...\" seems to sum this issue up nicely, almost as if Stan Lee himself sensed that there wasn't much material here and closed his eyes, held his breath, and said \"send it to the printers...\"&nbsp; We'll see how the fans responded soon enough...",
+  "letters_page": "I loved the one from Mrs. Susan Bomboy, who states:&nbsp; \"You don't have anything anywhere in the extra pages about subscriptions.&nbsp; Since I am 23 and a mother of two, I feel rather ridiculous buying comic books at the local stand.&nbsp; But if you force me to - I will!\"\n\nLee Christopherson contributes an FF poem to be sung to the tune of the Marine Corp Hymn - quite well done.\n\nFinally, Billy Robbin's letter states that he wrote a paper on comic books for school and got an A, but mentions his teacher \"wrote a note on my paper saying that I should be smart enough to realize that good books are better than comic books.\"&nbsp; He goes on to request that Marvel write a story against an \"educational villain\" that includes lots of facts \"so I can show my teacher that comics are at least partly educational.\"\n\nAnd to their credit, Marvel actually wrote this in response:\n<i>Actually, Billy, there is much truth in what your teacher says.&nbsp; While we DO try to inject as much quality, writing and fine artwork as possible in our mags, they can never replace \"good books,\" nor are they intended to.&nbsp; Comic mags are like candy - strictly for fun.&nbsp; You still need a balanced diet of classics and other fine literature.</i>\n\nThe <i>Announcements</i> section indicates that <i>Daredevil</i> seems to be an instant hit.&nbsp; \"But don't worry - we'll keep trying.&nbsp; We're bound to come up with a flop sooner or later.\"&nbsp; (You gotta love this stuff!)",
+  "highlight": "FIXME - write something"
 }

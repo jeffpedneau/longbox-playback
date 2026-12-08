@@ -13,9 +13,56 @@
   "release_week": 20,
   "cover_month": 8,
   "cover_year": 1964,
+  "review_date": "2023-07-21",
   "public_date": "2027-09-05",
   "weight": 0.75,
   "character": 8,
-  "grade": 0,
-  "story_title": "The Uncanny Unicorn!"
+  "grade": 5,
+  "story_title": "The Uncanny Unicorn!",
+  "appearances": [
+    {
+      "code": "unicorn",
+      "types": ["villain"],
+      "milestone": [
+        { "type": "first" }
+      ]
+    },
+    {
+      "code": "antonvanko",
+      "types": ["flashback"]
+    },
+    {
+      "code": "avengers",
+      "types": ["cameo"]
+    },
+    {
+      "code": "thor",
+      "types": ["cameo"]
+    },
+    {
+      "code": "hankpym",
+      "types": ["cameo"],
+      "note": "as Giant-Man"
+    },
+    {
+      "code": "janetvandyne",
+      "types": ["cameo"],
+      "note": "as Wasp"
+    }
+  ],
+  "creators": {
+    "writers": ["stan"],
+    "pencils": ["heck"],
+    "inkers": ["heck"],
+    "cover": ["kirby"]
+  },
+  "cover_link": "https://static.wikia.nocookie.net/marveldatabase/images/d/d6/Tales_of_Suspense_Vol_1_56.jpg",
+  "plot_summary": "Iron Man is sick of it all.&nbsp; He's one of the strongest beings on the planet, but he can never know a regular life as long as he has to wear that chest plate just to stay alive.&nbsp; Forget the whole thing then, he says.&nbsp; \"Let the Avengers stick to crime-fighting.&nbsp; <i>I'll</i> have a ball!\"&nbsp; He decides to go out on a date.\n\nAs he leaves, Pepper Potts answers the phone.&nbsp; It's the Avengers, trying to reach Iron Man.&nbsp; Tony says to tell them he sent Iron Man away on a long vacation!&nbsp; But it turns out the very menace they were calling about even now breaks into one of Stark's munitions factories - the <i>Unicorn</i>!&nbsp; He's there to sabotage America's military production and is seeking out Iron Man to prove he is superior.&nbsp; Since Iron Man isn't around, Happy tries to engage him but proves no match, and the Unicorn grabs Pepper, hoping that Stark will order Iron Man to go after him.&nbsp; Once he hears that Happy is on his way to the hospital and that Pepper is gone, Tony finally springs into action.\n\nWhile the Unicorn waits, he tells Pepper his costume was designed by the Crimson Dynamo behind the Iron Curtain (before he defected) and goes on to extoll its many abilities, including being able to \"throw a radiating <i>energy shield</i> around me, strong enough to protect me from the explosive force of a thousand tons of TNT!\"&nbsp; Thus, he's not at <i>all</i> afraid to take on Iron Man.\n\nAnd soon, Iron Man indeed tracks him down and attacks, snatching up Pepper and heading back to his factory, but the Unicorn follows and plants a bomb, set to go off at midnight - only 15 minutes from now!&nbsp; Iron Man fights, but time is running out - he has no idea where the bomb is hidden.&nbsp; Finally, he has no choice but to surrender and let him \"take you on a plane bound for the Iron Curtain\" with the Unicorn.&nbsp; He gives his word that he will do just that, only <i>deactivate the bomb</i>!&nbsp; He does, and they begin their flight east.&nbsp; But Iron Man only promised to get on the plane!&nbsp; Now that he's kept his word, he destroys the plane, but in the chaos, the Unicorn escapes.\n\nStark and Pepper visit Happy in the hospital.&nbsp; He's badly injured, but he'll survive, and Tony is never sure Pepper doesn't actually prefer Happy over him.&nbsp; But he realizes that's just part of the price of being Iron Man - he'll <i>never</i> lead a normal life.",
+  "grade_one_liner": "FIXME - write something",
+  "subtitle": "FIXME - write something",
+  "review_text": "there was nothing really <i>wrong</i> with this tale, but there likewise wasn't a ton going for it either.&nbsp; We can certainly understand that at times, Tony gets  frustrated at the limitations imposed at being Iron Man and how he owes his life to that technology and the toll it's taken.&nbsp; But in a selfish moment, he turns his back on the Avengers (who we'll find will have something to say about it in <i>Avengers</i> #7) and abandons keeping an eye out on his factories to go out on a date, resulting in Happy and Pepper both suffering.\n\nThe menace of the Unicorn was largely mundane, with the story <i>really</i> trying to paint him out to be far more of a threat than he actually seemed.&nbsp; And to have an entire Russian plane at his disposal ready to fly them straight to the Iron Curtain seemed a bit far-fetched as well (you'd think the FAA would have rules).&nbsp; Even after all these years of reading Iron Man, I didn't actually realize the Unicorn was Russian until I read this, which says a lot about how minimal an effect he's had in the life of the main character.\n\n[BOTTOM_LINE]\nOther than the introduction of the new and presumably ongoing character, the story gets a solid <i>Meh</i> rating.",
+  "side_note": [
+    "<b>Tales of the Watcher:</b>  \"The Watcher's Sacrifice!\"\n\nIn this story, we learn that the Watcher can transform himself into <i>living energy</i>, which he can direct through space, faster than the speed of light.&nbsp; Thus, Reed must have been wrong about the machine that we saw in [LINK:1964:FF_29|FF #29|2027-08-28].\n\nBut the tale is mostly silly - how the Watcher once intervened in a war by simply appearing in person to the attackers, causing them to flee, leaving him to address the beautiful leader of the defenders, but he is not allowed to love anyone and so has to leave her.&nbsp; <i>Yawn</i>..."
+  ],
+  "highlight": "FIXME - write something"
 }

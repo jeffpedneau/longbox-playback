@@ -2505,7 +2505,8 @@
       "release_year": 1964,
       "public_date": "2027-08-19",
       "weight": 1,
-      "character": 5
+      "character": 5,
+      "grade": 1
     },
     {
       "key": 336,
@@ -2516,7 +2517,8 @@
       "release_month": 5,
       "release_year": 1964,
       "public_date": "2027-08-22",
-      "weight": 1
+      "weight": 1,
+      "grade": 5
     },
     {
       "key": 337,
@@ -2527,7 +2529,8 @@
       "release_month": 5,
       "release_year": 1964,
       "public_date": "2027-08-25",
-      "weight": 1
+      "weight": 1,
+      "grade": 6.5
     },
     {
       "key": 338,
@@ -2538,7 +2541,8 @@
       "release_month": 5,
       "release_year": 1964,
       "public_date": "2027-08-28",
-      "weight": 1
+      "weight": 1,
+      "grade": 5
     },
     {
       "key": 339,
@@ -2551,7 +2555,8 @@
       "release_year": 1964,
       "public_date": "2027-08-31",
       "weight": 0.5,
-      "character": 12
+      "character": 12,
+      "grade": 3
     },
     {
       "key": 340,
@@ -2564,7 +2569,8 @@
       "release_year": 1964,
       "public_date": "2027-09-02",
       "weight": 0.33,
-      "character": 10
+      "character": 10,
+      "grade": 6
     },
     {
       "key": 341,
@@ -2576,7 +2582,8 @@
       "release_year": 1964,
       "public_date": "2027-09-05",
       "weight": 0.75,
-      "character": 8
+      "character": 8,
+      "grade": 5
     },
     {
       "key": 342,

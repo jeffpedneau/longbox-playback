@@ -13,9 +13,32 @@
   "release_week": 20,
   "cover_month": 8,
   "cover_year": 1964,
+  "review_date": "2023-07-20",
   "public_date": "2027-09-02",
   "weight": 0.33,
   "character": 10,
-  "grade": 0,
-  "story_title": "The Challenge of Loki!"
+  "grade": 6,
+  "story_title": "The Challenge of Loki!",
+  "appearances": [
+    {
+      "code": "loki",
+      "types": ["villain"]
+    },
+    {
+      "code": "thor"
+    }
+  ],
+  "creators": {
+    "writers": ["stan"],
+    "pencils": ["ditko"],
+    "inkers": ["roussos"],
+    "cover": ["kirby", "brodsky", "goldberg"],
+    "notes": ["Inker credited as \"George Bell\""]
+  },
+  "cover_link": "https://static.wikia.nocookie.net/marveldatabase/images/0/02/Strange_Tales_Vol_1_123.jpg",
+  "plot_summary": "Loki observes Dr. Strange from Asgard, thinking he can \"help me to defeat my despised arch-enemy, Thor, the thunder god!\"&nbsp; He'll trick Strange into stealing Thor's hammer.&nbsp; He convinces Strange to try and take the hammer, offering him a strand from the leather thong of the hammer that he'll need to cast a spell.\n\nUsing the strand, Strange summons \"an ethereal hand from a shadowy dimension\" which departs to seek out Thor.&nbsp; Sure enough, it snatches the hammer right out of Thor's hand in midair!&nbsp; He begins to fall.&nbsp; But even as Loki begins to gloat, Dr. Strange discovers that the sliver from Thor's hammer isn't evil, but that it's <i>Loki</i> who is evil!&nbsp; He turns to attack the Asgardian.\n\nLoki feels that Strange is no match for his own magic, and the two engage.&nbsp; \"Do you not realize that you are facing one of the <i>immortals</i>?\"&nbsp; Loki's magic is indeed impressive, but since he's still actually in Asgard, only casting an image of himself, Strange is able to repel it and retract the spell he sent out to snatch the hammer.&nbsp; Once back in Thor's grasp, he is able to use it to track down the source of the enchantment.\n\nBut Loki recovers and begins to show Strange how formidable he is.&nbsp; Strange is driven backwards - \"Despite my master of the mystic arts, I'm still a mortal - while <i>he</i> - he is far, far more!\"&nbsp; But just before Loki can finish off Strange, Thor arrives, and he has to withdraw or risk being discovered.&nbsp; \"But some day, Dr. Strange will pay for frustrating my plan!&nbsp; Loki never forgets!\"\n\nOnce Loki's presence has left the scene, the trail grows cold for Thor, and he's left wondering what actually happened.&nbsp; Meanwhile, Dr. Strange realizes how close he was to defeat, as he watches Thor depart from inside his mansion, knowing that \"for every mighty villain, there is a mightier hero!&nbsp; For every menacing enemy of mankind, there is a fighting <i>Avenger</i>!\"",
+  "grade_one_liner": "FIXME - write something",
+  "subtitle": "FIXME - write something",
+  "review_text": "From a story perspective, it's not the greatest tale, but the quite intriguing pitting of Loki against Dr. Strange and the notion that the magic of the human is actually able to wrest the hammer right out of Thor's hands (where Loki himself has failed for the most part) was worthy enough to give this adventure a full mid-grade rating - the highest yet for a story featuring this character (I believe).\n\nAs powerful as Dr. Strange is, the impression we're given here is that Loki is a far bigger threat, and in my opinion, that is as it should be.&nbsp; Dr. Strange himself adds things to the mystic arts that perhaps Loki is not currently able to wield, but we definitely get the sense that overall, Loki is more formidable, and that at least for <i>this</i> adventure, it was only Thor's approach that ultimately drove Loki away.\n\n[BOTTOM_LINE]\nThe splash page for the story indicates that the Mighty Thor will be \"drawn in the somewhat different Ditko style!&nbsp; (In fact, it's <i>so</i> blamed different, we're trying to hide it from Jolly Jack Kirby!)\"&nbsp; Indeed it was!&nbsp; Interesting, and more like some of the earliest Thor outings from <i>Journey Into Mystery</i> that were <i>not </i>drawn by Jack Kirby.\n\nThe lack of even a <i>single</i> supporting character for Dr. Strange continues to be a major limitation in his development.&nbsp; Every issue seems to start with him sitting around his mansion, waiting to detect another menace.&nbsp; The man seemingly has no life!&nbsp; I'm sure this will have to change at some point.&nbsp; One can only hope!",
+  "highlight": "FIXME - write something"
 }
