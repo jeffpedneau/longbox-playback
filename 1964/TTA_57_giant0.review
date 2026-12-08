@@ -1,0 +1,74 @@
+{
+  "key": 326,
+  "index": 147,
+  "story": 0,
+  "title": 21,
+  "issue": 57,
+  "issuetype": 1,
+  "own": false,
+  "show_ownership": false,
+  "release_date": "1964-04-02",
+  "release_month": 4,
+  "release_year": 1964,
+  "release_week": 14,
+  "cover_month": 7,
+  "cover_year": 1964,
+  "review_date": "2023-07-14",
+  "public_date": "2027-07-24",
+  "save_date": "2026-11-30",
+  "weight": 0.75,
+  "character": 5,
+  "grade": 5.5,
+  "story_title": "On the Trail of the Amazing Spider-Man!",
+  "appearances": [
+    {
+      "code": "spiderman"
+    },
+    {
+      "code": "egghead",
+      "types": ["villain"]
+    }
+  ],
+  "creators": {
+    "writers": ["stan"],
+    "pencils": ["ayers"],
+    "inkers": ["reinman_paul"],
+    "cover": ["kirby"]
+  },
+  "assets": {
+    "AWeapon": {
+      "location": "left",
+      "width": "14%"
+    },
+    "DelayedSpiderSense": {
+      "location": "right",
+      "width": "16%"
+    },
+    "MisunderstandingFightBegins": {
+      "location": "center",
+      "width": "large"
+    },
+    "NastyHateful": {
+      "location": "right",
+      "width": "13%"
+    },
+    "NaturalEnemies": {
+      "location": "left",
+      "width": "20%"
+    },
+    "TheyveBeenDuped": {
+      "location": "left",
+      "width": "12%"
+    }
+  },
+  "cover_link": "https://static.wikia.nocookie.net/marveldatabase/images/5/5a/Tales_to_Astonish_Vol_1_57.jpg",
+  "plot_summary": "Hank announces to Jan that he has something for her that she'll like.&nbsp; She wonders aloud if it's jewelry or perfume, but Hank excitedly tells her it's a new weapon.&nbsp; Her response is, \"How <i>romantic</i>!&nbsp; There's a moon outside... soft breezes and the scent of honeysuckle in the air!&nbsp; And what do <i>you</i> have for me?&nbsp; A <i>weapon</i>!\"\n\nIt's a compressed air gun.&nbsp; Finally she'll have something more than just her small size to fight with -- a wasp's \"sting\" as it turns out.&nbsp; \"My my!&nbsp; It's something no bachelor girl should ever be without!\"\n\nBut elsewhere, the brilliant, evil Egghead is about to re-emerge from hiding.&nbsp; After months of research, he believes he's finally worked out the details of reliable communication with the ants, which will allow him to influence what they tell Ant/Giant-Man.&nbsp; He sends out a false message through the ants to confuse his enemy, stating that Spider-Man is searching for Giant-Man to attack!&nbsp; Hank sends the Wasp out to search the city and find Spider-Man!\n\nBut when she does track him down, she's so eager to try out her new \"sting\" that she attacks Spider-Man, who quickly recovers, detects her presence with the aid of his spider sense, and webs her up.&nbsp; Giant-Man soon arrives and challenges Spider-Man (who has no idea why he's being attacked).&nbsp; Egghead watches on, thrilled that no one will realize <i>he's</i> their real enemy.&nbsp; He actually calls the police to report the fight, suggesting they send a riot squad.&nbsp; Soon the police are on the scene.&nbsp; Hank even says, \"Keep your men back!&nbsp; <i>I'll</i> get Spider-Man for you!\"\n\nEgghead is thrilled because it means the police won't be around to stop his heist on a payroll truck on the other side of town.&nbsp; They do <i>indeed</i> pull it off, but eventually, Hank is notified by ants of what's going on, and the Wasp realizes they've been duped into attacking each other.&nbsp; Spider-Man is invited to join the pair of Avengers and head to where the ants saw Egghead's gang go.&nbsp; Before long, they arrive and begin to spoil Egghead's dastardly plan.\n\nEgghead actually offers them a portion of the loot if they'll only attack each other!&nbsp; But of course not!&nbsp; Yet while the evil gang is rounded up and turned over to the waiting police, the Wasp and Spider-Man find that they feel loathing toward each other, perhaps because wasps and spiders aren't on the best of terms in nature and are natural enemies.\n\nWith the true villain's plan exposed, Spider-Man heads off, leaving Giant-Man and the Wasp alone once more.",
+  "grade_one_liner": "The Wasp levels up in an important new development, Egghead brings in\nSpider-Man to stir up chaos, but the plot mostly stands still after that.",
+  "subtitle": "A New Weapon, An Old Misunderstanding",
+  "review_text": "[ASSET: left | AWeapon | width=14%] The book starts off with one of its funniest lines in a long while, featuring a scene where Hank is <i>bursting</i> at the seams to give Jan a gift.&nbsp; But after she gets her hopes up that it might <i>finally</i> be jewelry or perfume, Hank obliviously informs her that, [SPAN: severity=warning; text=\"I've created a new <i>weapon</i> for you!\"]\n[BR]\n[BR] And her immediate (and absolutely deadpan) reaction is essentially,\n[BR] [SPAN: severity=info; text=\"How <i>romantic</i>!&nbsp; A <b><i>weapon</i></b>!&nbsp; ...something no bachelor girl should ever be without!\"]\n\n[SPAN: severity=success; fonttype=bold; text=It's an absurdly funny moment], something that writer Stan Lee instantly recognized as having comedic value, while at the same time <b>finally giving the Wasp an offensive capability she had been missing.</b>\n\n(Even this issue's solo Wasp tale at the end had to make sure to explicitly state that it occurred <i>before</i> the events of the <i>main</i> story -- since Jan having a weapon would have <i>completely</i> changed the entire course of that shorter tale).\n\n[DIVIDER]\nAfter the preliminaries were over, it was time to bring in this month's villain, in this case, [SPAN: severity=error; text=the evil, calculating genius that is Egghead,] who made his last appearance an entire year ago, in [LINK:1963:TTA_45_ant0|TTA #45], when Hank was still just Ant-Man.\n\nPitting Spider-Man against Ant-Man (now Giant-Man) wasn't a <i>terrible</i> plan, and it was actually <i>on brand</i> for the manipulating Egghead, [SPAN: severity=success; text=so I have to give credit to the co-creators for keeping him in character.]\n\nEven though his plan ultimately failed, the whole scheme felt right up his alley.\n\n[DIVIDER]\n[ASSET: right | DelayedSpiderSense | width=16%] After the Wasp manages to surprise Spider-Man with her new sting weapon, the young hero is easily able to save himself.&nbsp; Only then does his spider sense kick in and help identify his attacker as insect-sized, which allows him to web her up.\n[BR]\n[BR] But I'm sure I'm not the only one asking:\n[BR] [SPAN: severity=warning; text=Why didn't his spider sense warn him before her initial <i>attack</i>?]\n[BR] [SPAN: fontsize=small; text=(But we all know the answer:&nbsp; because it would have made too much... <i>err...</i> \"sense!\")]\n\nWhat follows is a classic \"misunderstanding\" battle that plagues so many of these pages.\n[BR] [HANG0] But at least in this regard, Marvel is not alone -- it's simply par for the main course,\n[BR] which is to serve spectacle and [SPAN: severity=info; fontsize=larger; text=hold the resolution!]\n\nGiant-Man soon joins the scene, and the heroes battle it out while an ecstatic Egghead laughs, alerts the police to draw them away from his planned heist, and then proceeds with his dastardly plan.\n[ASSET: center | MisunderstandingFightBegins | width=large]\n\nOf course, it never hurts that there is always a seemingly endless supply of henchmen around to help do your dirty work, not to mention (in this case) a truck large enough to park an entire armored car inside of -- see page 11.\n\n[SPAN: severity=error; text=These are just the standard super-villain tricks of the trade, and one has to sometimes politely look the other way...]\n\n[ASSET: left | TheyveBeenDuped | width=12%] After a couple of pages of lackluster action (during which time Egghead has already made off with the cash), Spider-Man and Giant-Man realize they've been duped, join forces, and the rest of the issue plays out about how you'd expect.\n[BR]\n[BR] Hank's handy-dandy ant spy network quickly points the way to the villain's secret hideout, and after a final (and futile) three pages of mostly lethargic action, the [SPAN: severity=success; fonttype=bold; text=day is saved,] and off to prison goes Egghead and his band of flunkies.\n\n[DIVIDER]\n[ASSET: left | NaturalEnemies | width=20%] [ASSET: right | NastyHateful | width=13%] The only thing left was to toss in the seemingly-late addition brainstorm of Stan Lee, which postulated that both Spider-Man and the Wasp have a mutual dislike of each other -- with the only explanation provided being that \"spiders and wasps are natural enemies.\"\n[BR]\n[BR] What's particularly strange is that neither character showed the slightest indication of this supposed hostility during their earlier meeting.\n\nApplying that same logic, should be soon expect the Wasp to suddenly have an unnatural urge to <b>consume Hank</b>?&nbsp; [SPAN: severity=info; text=I'm sorry, Stan, but this entire thread seems head-scratching and arbitrary, and I, for one, <b>don't buy it</b>!]\n\nAs for the artwork, Jack Kirby's cover rendition of Spider-Man is so incomplete (missing rear insignia) that it's hard not to speculate that perhaps it is <i>intentional</i>, especially after he failed to draw Spider-Man's <i>front</i> insignia on the cover of last summer's [LINK:1963:ST_Annual_2_torch0|ST Annual 2].\n\nAs good as Kirby is, one can't help but wonder if he does these things on <i>purpose</i> because he might disapprove.&nbsp; (Still, it <i>is</i> Stan Lee's job as editor to spot problems like these and demand changes...)\n\nThe <i>inner</i> images of Spider-Man were fine, but, I remind you that they were drawn by <i>Dick Ayers</i>, rather than Jack.\n\n[BOTTOM_LINE]\nThis was, without <i>question</i>, a better offering for this title, despite having some genuinely questionable moments.\n\nIt was by no means a <i>great</i> story, but it proves to be necessary, if only because the Wasp is [SPAN: severity=success; text=finally given some offensive firepower] (while at the same time providing a very welcome laugh-out-loud moment).&nbsp; The interplay between the two main characters is one of the title's few strong features -- namely, [SPAN: severity=info; text=the nerdy scientist and the romantic heroine.]\n\nGiven the typical dearth of memorable [SPAN: fontsize=larger; fonttype=italic; text=Tales to Astonish] scenes, watching the pair share an actual world-building moment was so <i>welcome</i> that it's hard not to appreciate anything that doesn't immediately induce vomiting (a reaction this book has inspired <i>more than once</i> in the past).\n\n[SPAN: severity=success; fonttype=bold; text=This was, in fact, one of the title's most readable issues.]\n\nWhether it was because of Spider-Man, the Wasp's new weapon, or Egghead actually using his absurdly large... <i>uh...</i> head -- I can't say.\n\nWhile the action was largely routine, the villain's master plan quite ordinary, and the overused mix-up between the two heroes flirting dangerously close to trope-level \"misunderstanding\" (a battle that never resolves anything), it nevertheless serves its purpose in these early days of Marvel of showing a universe in active development, where heroes bump into each other on an almost monthly basis.\n\nPerhaps for now, that's still a novelty -- heroes fighting each other -- but one look at this month's covers shows that Marvel is <i>totally</i> leaning into this in a big way!\n\nThe bit at the end with Wasp and Spider-Man both expressing a puzzling loathing for each other seemed to come out of left field, particularly when they'd already had a brief encounter earlier in the story, with neither of them making any mention of such feelings, so some points off there, but even <i>that</i> was not enough to prevent the overall experience from being a positive one.\n\n[SPAN: severity=info; fontsize=larger; text=Flawed and limited in scope as it was, the story still provided some admittedly delightful moments.]",
+  "side_note": [
+    "[HANG0] On page 16, in response to Egghead offering Giant-Man a portion of his stolen haul, Hank says,\n[BR] [SPAN: fontsize=larger; text=\"For <i>shame</i>, Egghead!&nbsp; You know that money is the root of all evil!\"]\n\n[HANG0] This is a common misquote of the original Scriptural passage of 1 Timothy 6:10, which <i>actually</i> reads:\n[BR] [SPAN: severity=info; fontsize=larger; text=\"For the <b>love of</b> money is the root of all evil.\"] (or \"all <i>kinds</i> of evil\" in some English translations).\n\nObviously a minor point, but seeing it there quoted <i>incorrectly</i> was a brief eye-opener...",
+    "<b>Solo Wasp Tale:</b>  \"A Voice in the Dark!\"\n[BR] (by Stan Lee, Larry Lieber and Chic Stone)\n\nThe back-up solo Wasp tale was a run-of-the-mill story, with her tracking down a jewel thief while on her way back from the orphanage, having just told her latest tale to the kids.\n\nAfter she realizes she is too small to actually confront the thief, she calls out from \"nowhere\" pretending to be the Invisible Girl, claiming to have just summoned the rest of the FF for backup!&nbsp; The thief is so terrified, he turns himself in.\n\nWhen she finally arrives for her dinner date with Hank, she finds he doesn't believe her story.\n[BR] It was the <i>Invisible Girl</i> who captured the thief after all, not <i>her</i>!\n\nNot much meat here, but it was somewhat interesting to see the Wasp going at it alone\n\nAn Editor's Note indicates that the story takes place before the Wasp got her sting from Hank.&nbsp; In this case, that turns out to be advantageous, because the presence of such a weapon would have changed the entire tone of the story.\n\nWhat's also interesting about this story is the signed photo of Giant-Man on the splash page that reads, \"With all my love.&nbsp; Hank\"&nbsp; <i>Curious</i> how a Giant-Man photo is so very obviously labeled \"Hank\" when Giant-Man's identity is still supposedly secret... <i>Hmm...</i>"
+  ],
+  "highlight": "Egghead's scheme is forgettable, but Spider-Man's visit and the upgraded Wasp provide the real \"sting.\""
+}
