@@ -16,6 +16,33 @@
   "weight": 1,
   "character": 0,
   "grade": 0,
+  "assets": {
+    "BoneheadMistakes": {
+      "location": "left",
+      "width": "12%"
+    },
+    "DaredevilHit": {
+      "location": "left",
+      "width": "12%"
+    },
+    "EarlyNoPrize": {
+      "location": "left",
+      "width": "12%"
+    },
+    "MarvelAgeOfComics": {
+      "location": "right",
+      "width": "12%"
+    },
+    "MillieTheModel": {
+      "location": "right",
+      "width": "12%"
+    },
+    "StansHair": {
+      "location": "left",
+      "width": "12%"
+    }
+  },
+  "plot_summary": "[ASSET: left | BoneheadMistakes | width=12%] [ASSET: right | MillieTheModel | width=12%] Once more, the self-deprecating humor shines.&nbsp; One has only to look at the covers of a couple of this month's books, where [LINK:1964:AVEN_6|AVEN #6|2027-08-13] (left) boasts about \"...more super-bonehead <i>mistakes</i> than ever...!\"&nbsp; while at the same time, [LINK:1964:JIM_106_thor0|JIM #106|2027-08-16] (right) suggests that \"If you don't <i>like</i> this epic battle... you might enjoy '<i>Millie the Model!</i>'\"\n\n[ASSET: left | StansHair | width=12%] The various <b>Special Announcements Section</b> is quickly turning into a place where readers get bits and pieces of new information about the creative team, as this snippet shows (from this month's [LINK:1964:AVEN_6|AVEN #6|2027-08-13]), where it is revealed that \"Jack Kirby has more hair than Stan Lee does!&nbsp; Stan just kinda combs down the fuzz!\"\n\n\n[ASSET: left | DaredevilHit | width=12%] (from [LINK:1964:FF_29|FF #29|2027-08-28])\n\n[ASSET: right | MarvelAgeOfComics | width=12%] <b>FIXME</b>\n\nThe <b>Special Announcements</b> also indicate that Spider-Man will be facing off against the \"Sinister Six\" in this summer's first-ever annual.&nbsp; Also in store is the second Fantastic Four annual, where the \"Secrets of Doctor Doom\" will be revealed!\n\n[ASSET: left | EarlyNoPrize | width=12%] This image from the announcements of [LINK:1964:XMEN_6|XMEN #6|2027-08-22] not only discusses whether Prince Namor is a true mutant but morphs into one of the earliest mentions of \"no-prize,\" where the primary reason is given as \"You know our theory:&nbsp; If there are no winners, there can't be any losers!&nbsp; Besides, prizes cost money!\"",
   "meanwhile": {
     "table": [
       { "title": "Patsy and Hedy", "issue": "95" },
