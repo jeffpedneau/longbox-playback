@@ -1,0 +1,82 @@
+{
+  "key": 338,
+  "index": 157,
+  "story": 0,
+  "title": 5,
+  "issue": 29,
+  "issuetype": 1,
+  "own": false,
+  "show_ownership": false,
+  "release_date": "1964-05-12",
+  "release_month": 5,
+  "release_year": 1964,
+  "release_week": 20,
+  "cover_month": 8,
+  "cover_year": 1964,
+  "review_date": "2023-07-20",
+  "public_date": "2027-08-28",
+  "save_date": "2026-12-21",
+  "weight": 1,
+  "grade": 4,
+  "story_title": "It Started on Yancy Street!",
+  "appearances": [
+    {
+      "code": "watcher"
+    },
+    {
+      "code": "redghost",
+      "types": ["villain"]
+    },
+    {
+      "code": "superapes",
+      "types": ["villain"]
+    }
+  ],
+  "creators": {
+    "writers": ["stan"],
+    "pencils": ["kirby"],
+    "inkers": ["stone"],
+    "cover": ["kirby", "stone", "goldberg"]
+  },
+  "assets": {
+    "FillerIssue": {
+      "location": "right",
+      "width": "14%"
+    },
+    "NotMuchHappening": {
+      "location": "left",
+      "width": "12%"
+    },
+    "PhotoPanel": {
+      "location": "left",
+      "width": "28%"
+    },
+    "RealVillain": {
+      "location": "center",
+      "width": "large"
+    },
+    "RedGhostTumbles": {
+      "location": "left",
+      "width": "16%"
+    },
+    "SentHome": {
+      "location": "left",
+      "width": "14%"
+    },
+    "ThroughTheWall": {
+      "location": "right",
+      "width": "11%"
+    },
+    "WatcherIsntHome": {
+      "location": "center",
+      "width": "large"
+    }
+  },
+  "cover_link": "https://static.wikia.nocookie.net/marveldatabase/images/6/62/Fantastic_Four_Vol_1_29.jpg",
+  "plot_summary": "The FF are harassed on Yancy Street after responding to a report, but it seems the only reason they were summoned was so they could be heckled and attacked by the Yancy Streeters.&nbsp; The Torch even remarks, \"Boy!&nbsp; If Spider-Man ever learns about this, I'll never hear the end of it!\"&nbsp; They return to the Baxter Building, where Reed wonders if perhaps one of their old enemies is responsible for the neighborhood gang's ongoing hostility towards them.\n\nThey decide to open their fan mail only to discover a booby-trapped package from the Yancy Streeters, suggesting that they're \"too chicken\" to go back there at midnight.&nbsp; But go back they do, only to encounter a gorilla!&nbsp; Then an orangutan strikes, and finally a baboon, and as they tangle with the three apes, Reed starts putting two and two together as well, and sure enough, the Red Ghost himself appears, having apparently escaped the Moon.&nbsp; So it <i>wasn't</i> the Yancy Street Gang after all!\n\nAfter capturing the Torch and threatening to kill him, he leads the rest of the FF to his \"moon ship.\"&nbsp; And soon, they blast off toward the Moon.&nbsp; Once there (two days later), the Red Ghost ejects them onto the \"airless surface of the desolate moon\" and only Sue's invisible force field provides them with momentary oxygen.&nbsp; But it will only last a few minutes, and Ben ponders aloud, \"Think of all the frantic FF clubs that'll be goin' outta business!\"\n\nBut the Blue Area of the moon is nearby, and it has air.&nbsp; The quartet blasts through rock and finally emerges in a tunnel that contains such alien technology, Reed speculates it can only belong to the Watcher!&nbsp; And sure enough, an image of the Watcher appears to warn them.&nbsp; He's far away, observing something else at the moment, but they're free to take sanctuary here as long as they don't touch anything.\n\nBut Reed is smart enough to puzzle out some of the things, and soon a strange force reaches into space and hauls the Red Ghost's ship back to the Blue Area of the moon, and there, complete with air to breathe, the FF engage once again with him and his apes.&nbsp; A couple of pages of battle action ensue, followed by the Red Ghost tracking Reed down inside the Watcher's house, before Sue enters and causes him to fall into an odd machine that Reed speculates is a \"matter transmitter,\" perhaps even one the Watcher might use to travel between galaxies.&nbsp; The Red Ghost could literally be anywhere in the entire <i>universe</i> now.\n\nThe apes take off in the moon ship, seemingly leaving the FF stranded on the Moon's surface.&nbsp; But at that moment, the Watcher reappears, and free to at least ensure his own privacy, he transports the FF back to Yancy Street, where everything began...",
+  "grade_one_liner": "Kirby provides a couple of visual treats, but the story is mostly filler.\nEven a spaceship on Yancy Street can't make this adventure take off.",
+  "subtitle": "From Russia, Without Logic",
+  "review_text": "[ASSET: left | NotMuchHappening | width=12%] The initial couple of pages promised this as an off-beat adventure featuring the Yancy Street Gang, and for once did not contain pages of Ben and Johnny squabbling.&nbsp; The memorable cover also seemed to sell the concept, and was, in fact, [SPAN: severity=success; text=one of the book's best aspects] -- praised also by Joe Hartlaub in his letter printed in FF #32.\n[BR]\n[BR] It's just sad that the story trod water for about six pages before anything actually happened, almost as if Stan and Jack hadn't a clue what to do.&nbsp; Faced with a looming deadline, perhaps, they dropped the FF on Yancy Street and featured them being pelted by heads of lettuce, having trash cans or buckets of water dumped on them, and even being sprayed with sneezing powder, all seemingly in an effort to portray what might happen to the Fantastic Four if they really <i>did</i> look around Yancy Street.\n\n[SPAN: severity=info; fontsize=larger; text=Fair enough.]\n\nAfter all, the Yancy Street Gang is normally worth a chuckle or two.&nbsp; But in the process, they seemed to have mixed in a little, \"You know what?&nbsp; It's been a while since we've heard from the Red Ghost.&nbsp; What if we brought him back from the Moon, along with his three apes?\"\n\n[SPAN: severity=info; fontsize=larger; text=Again... fair.]\n[BR] [SPAN: severity=warning; text=But to <i>combine</i> the stories and show the FF battling against a trio of super-powered apes...&nbsp; on Yancy Street?]\n\n[SPAN: severity=info; fontsize=larger; text=You can almost <i>hear</i> the two co-creators grasping at straws in the Bullpen offices.]\n\nIt's truly <i>astonishing</i> how long they managed to let the story (such as it was) play out until finally revealing who was behind the attacks.&nbsp; In the interim, anyone who had read the FF for longer than a year had already put two and two together, <b>long</b> before Reed ever did.\n\n[DIVIDER]\n[SPAN: severity=error; fontsize=larger; fonttype=bold; text=Enter the Red Ghost,] vowing to get revenge on the FF:\n[ASSET: center | RealVillain | width=large]\n[SPAN: fontsize=small; text=(but not until the bottom of page 9, which means that nearly half the book was already gone...)]\n\nEven this might have been forgiven if Stan and Jack had decided at that point to spend a page or so having the Soviet scientist monologue at the team and explain how it is that he (and his super apes) made his way back to Earth, because <i>remember</i>, last year's [LINK:1963:FF_13|FF #13] ended with him running for his life from his three apes up on the Moon while the Fantastic Four began their trip home.\n\nBut did the co-creators bother to explain or even have the FF <i>ask</i>?&nbsp; [SPAN: severity=warning; fontsize=larger; fonttype=bold-italic; text=Heck no!]\n\nInstead, the Red Ghost orders the FF to board his ship \"in the early morning gloom of Yancy Street\" (as page 10 indicates).&nbsp; [SPAN: severity=warning; text=That <i>alone</i> is astonishing!]\n\n[SPAN: severity=info; text=This Russian-born scientist has managed to sneak a ship, capable of launching into space, into a neighborhood in New York City without anyone noticing... and take <i>off</i> in it, no less!]\n\n[ASSET: right | ThroughTheWall | width=11%] Furthermore, the brief scuffle that takes place on board (see pages 12 and 13) shows that the craft is [SPAN: severity=info; text=immensely large,] as none of them seem to have any problems moving about the cabin or using their powers in its interior.\n[BR]\n[BR][SPAN: fontsize=small; text=<i>Hey</i>, if I were the Red Ghost, I might show a little more <i>care</i> walking through the ship's walls.]\n[BR] [SPAN: fontsize=small; text=One false step, and you're likely to find yourself tumbling helplessly into the endless vacuum of space!]\n\n\n[DIVIDER]\n[ASSET: left | PhotoPanel | width=28%] Despite the story lacking any teeth thus far, artist Jack Kirby [SPAN: severity=success; text=at least made some attempt to spice it up] by using an actual photographic background at the bottom of page 11.&nbsp; It's the first time this has ever been done <i>in this title</i>, apparently the first of its kind.\n[BR]\n[BR] Admittedly, this was [SPAN: severity=success; fonttype=bold; text=well done] and must have been a novelty for its day.&nbsp; Indeed, it got rave reviews by the fans in their published letters (again, see them in FF #32).\n[BR]\n[BR] The panel also shows one of the few times in the story where Stan shows some sense, revealing that the trip to the Moon took two days.\n\nBut are we to believe that the Fantastic Four sat around twiddling their thumbs during that <i>entire time</i> and that they only acted against their captors once they reached the <i>Moon</i>?&nbsp; [SPAN: severity=warning; text=This is head-shakingly weak logic] which only underscores how little effort seems to have gone into this month's offering.\n\n<i>Finally</i>, on page 13, the Fantastic Four are sent down onto the airless surface of the Moon.&nbsp; If it weren't for the fact that they just spent <b>two entire days</b> getting there, I'd say it would have been one of the fastest ways to consume 13 pages of a book.\n\nWith around 60% of the story already in the rear-view mirror, the FF are forced into making their way to the Blue Area of the Moon to get access to breathable air.&nbsp; They remembered this as being the base of the mysterious Watcher who they first met back in [LINK:1963:FF_13|FF #13].\n\nThe only problem?&nbsp; The Watcher isn't home.\n[ASSET: center | WatcherIsntHome | width=large]\n\n[ASSET: left | RedGhostTumbles | width=16%] But that only means that Reed is free to rummage through the Watcher's many gadgets, eventually enticing the Red Ghost to land on the Moon as well (albeit four pages later).\n[BR]\n[BR] That left Jack needing to draw only four pages of battle action before the villain is pushed off balance and sent away, where he could be \"anywhere in the universe by now\" (as Reed points out on the book's final page).\n\n[DIVIDER]\n[ASSET: left | SentHome | width=14%] [ASSET: right | FillerIssue | width=14%] And how did the FF return to Earth?\n[BR] Well... since the three <i>apes</i> had taken off with the Red Ghost's ship...\n[BR]\n[BR] [SPAN: severity=warning; text=<b><i>What?</i></b>  Three apes fix a spaceship and take off with it?]\n[BR] [SPAN: fontsize=small; text=(But there it <i>is</i> at the top-right of page 22!)]\n[BR]\n[BR] ... the Watcher returns and decides he needs his privacy back.\n[BR] <b><i>Presto</i></b><i>!</i>  The FF are even happy to see Yancy Street once more!\n\nBefore I close, [SPAN: severity=warning; text=let's not forget about those three apes!]\n[BR] As I mentioned, the last page shows them taking off in the moon ship.\n[HANG] * What will become of them?\n[HANG] * Will Stan remember they're out there?\n\n[SPAN: fontsize=small; text=(What do <i>you</i> think?)]\n\n[BOTTOM_LINE]\nPicture the Marvel Bullpen in early 1964, with Stan and Jack plotting their next issue of the Fantastic Four.\n\n[HANG0] Stan looks at Jack:&nbsp; \"Sorry... I got <i>nothing</i>!\"\n[HANG0] Jack chomps on his cigar and replies:&nbsp; \"Don't look at <i>me</i>!&nbsp; <i>You're</i> supposed to be the writer here!\"\n[HANG0] Stan:&nbsp; \"Well, we haven't heard from the Red Ghost in a while...\"\n[HANG0] Jack (<i>growling</i>):&nbsp; \"Okay... and I guess if we left him on the Moon, we ought to show the Watcher too.\"\n[HANG0] Stan (<i>excited</i>):&nbsp; \"Sounds good!&nbsp; And for a twist, let's start it out on Yancy Street and... <i>well</i>... <i>you</i> can make up the rest...\"\n\n[SPAN: severity=error; text=... and here we are...]&nbsp; [SPAN: fontsize=small; fonttype=italic; text=(Ouch!)]\n\nDid it matter to either of them that the readers <b>never learned</b> how the Red Ghost and his apes managed to get back to Earth?&nbsp; [SPAN: severity=warning; fonttype=bold-italic; text=(Nope!)]&nbsp; They not only <b>did</b> (<i>somehow</i>), but they managed to [SPAN: severity=warning; text=smuggle a spaceworthy craft right into the middle of Yancy Street!]\n\n[SPAN: severity=error; text=This was such a glaring oversight] that it prompted a letter (published in FF #32), penned by none other than George R. R. Martin himself [DECODER_RING: <i>Surely</i> a name many people are now familiar with...], who pointed this out -- a letter that contained a response which I will cover in that issue's write-up.\n\n[SPAN: severity=info; text=As for the Watcher...] despite being prominently featured on the cover, he really plays no major role at all.&nbsp; His image appears to the FF long enough to warn them not to mess with his stuff.&nbsp; Only <i>later</i> does the man himself return home <i>for real</i> on the last page to transport them back to Earth, but it's really his collection of whiz-bang devices scattered about in his Moon-based home that star in this story, so that strikes me as [SPAN: severity=error; text=a wasted opportunity.]\n\nIn other words, the Watcher seemed remarkably unnecessary to the proceedings (except to provide taxi service back \"home\" to Yancy Street, that is).\n\nLet's give the co-creators <i>some </i>credit though:\n[HANG] * The cover was [SPAN: severity=success; fonttype=bold; text=fantastic,] even if somewhat generic (still <i>definitely</i> CGC-worthy),\n[HANG] * and Jack's page 11 photographic backdrop -- apparently the first of its kind -- [SPAN: severity=success; text=was not to be <i>missed</i>.]\n\nIn the end, however, these were mere [SPAN: severity=info; text=artistic highlights] that tried to mask the fact that so very little happened in the story... so little, in fact, that when Stan got through writing the dialogue, he added a final editorial note that seemingly began with an <i>apology</i>:\n\n[SPAN: severity=warning; fontsize=larger; text=\"Whether this ish is a hit or a flop remains to be seen...\"]\n\nThat sentiment seems to sum up this issue nicely, almost as if Stan Lee himself sensed how little material he had to work with and, in resignation:\n[HANG] * closed his eyes,\n[HANG] * took a deep breath,\n[HANG] * grimaced,\n[HANG] * handed the pages over to a harried office-worker,\n[HANG] * and with a final proclamation of, [SPAN: severity=warning; fontsize=larger; text=\"Send it to the printers...\"]\n\n...we were left staring in amazement at this 29<sup>th</sup> issue of the Fantastic Four... [SPAN: severity=error; text=now 12 cents poorer...]\n\n[SPAN: fontsize=larger; text=Even with that wonderful cover, I think an overall readable grade is an act of mercy!]\n\n[SPAN: severity=info; fontsize=larger; text=My money is on \"<b>flop</b>,\" but we'll see how the fans responded soon enough...]",
+  "letters_page": "I loved the one from Mrs. Susan Bomboy, who states:&nbsp; \"You don't have anything anywhere in the extra pages about subscriptions.&nbsp; [SPAN: severity=info; text=Since I am 23 and a mother of two, I feel rather ridiculous buying comic books at the local stand.&nbsp; But if you force me to -- I will!\"]\n\nLee Christopherson contributes an FF poem to be sung to the tune of the Marine Corps Hymn -- [SPAN: severity=success; text=quite well done.]\n\nFinally, Billy Robbin's letter was excellent, but since it was more of a generic one, rather than being specifically about the Fantastic Four, I've elected to include it as part of this [SUMMARY: 1964-05 | month's summary] rather than as part of this issue alone.",
+  "highlight": "The Red Ghost smuggles a spaceship onto Yancy Street, but even Kirby's artistic highlights can't disguise a painfully thin story in which the Watcher barely bothers to show up."
+}
