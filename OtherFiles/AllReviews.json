@@ -2605,7 +2605,8 @@
       "release_month": 6,
       "release_year": 1964,
       "public_date": "2027-09-11",
-      "weight": 1
+      "weight": 1,
+      "grade": 7
     },
     {
       "key": 344,
@@ -2617,7 +2618,8 @@
       "release_year": 1964,
       "public_date": "2027-09-14",
       "weight": 0.75,
-      "character": 16
+      "character": 16,
+      "grade": 6
     },
     {
       "key": 345,
@@ -2629,7 +2631,8 @@
       "release_year": 1964,
       "public_date": "2027-09-17",
       "weight": 0.75,
-      "character": 5
+      "character": 5,
+      "grade": 4.5
     },
     {
       "key": 346,
@@ -2640,7 +2643,8 @@
       "release_month": 6,
       "release_year": 1964,
       "public_date": "2027-09-20",
-      "weight": 1
+      "weight": 1,
+      "grade": 6.5
     },
     {
       "key": 347,
@@ -2651,7 +2655,8 @@
       "release_month": 6,
       "release_year": 1964,
       "public_date": "2027-09-23",
-      "weight": 1
+      "weight": 1,
+      "grade": 4
     },
     {
       "key": 348,
@@ -2662,7 +2667,8 @@
       "release_month": 6,
       "release_year": 1964,
       "public_date": "2027-09-26",
-      "weight": 1
+      "weight": 1,
+      "grade": 4.5
     },
     {
       "key": 349,
@@ -2675,7 +2681,8 @@
       "release_year": 1964,
       "public_date": "2027-09-29",
       "weight": 0.75,
-      "character": 13
+      "character": 13,
+      "grade": 2.5
     },
     {
       "key": 350,
@@ -2688,7 +2695,8 @@
       "release_year": 1964,
       "public_date": "2027-10-01",
       "weight": 0.33,
-      "character": 10
+      "character": 10,
+      "grade": 1.8
     },
     {
       "key": 351,
@@ -2700,7 +2708,8 @@
       "release_year": 1964,
       "public_date": "2027-10-04",
       "weight": 0.75,
-      "character": 8
+      "character": 8,
+      "grade": 6
     },
     {
       "key": 352,
@@ -2711,7 +2720,8 @@
       "release_month": 6,
       "release_year": 1964,
       "public_date": "2027-10-07",
-      "weight": 2
+      "weight": 2,
+      "grade": 6.5
     },
     {
       "key": 353,

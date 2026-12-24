@@ -13,8 +13,30 @@
   "release_week": 24,
   "cover_month": 9,
   "cover_year": 1964,
+  "review_date": "2023-07-28",
   "public_date": "2027-09-26",
   "weight": 1,
-  "grade": 0,
-  "story_title": "The Dreaded Diablo!"
+  "grade": 4.5,
+  "story_title": "The Dreaded Diablo!",
+  "appearances": [
+    {
+      "code": "diablo",
+      "types": ["villain"],
+      "milestone": [
+        { "type": "first" }
+      ]
+    }
+  ],
+  "creators": {
+    "writers": ["stan"],
+    "pencils": ["kirby"],
+    "inkers": ["stone"],
+    "cover": ["kirby", "stone", "goldberg"]
+  },
+  "cover_link": "https://static.wikia.nocookie.net/marveldatabase/images/d/da/Fantastic_Four_Vol_1_30.png",
+  "plot_summary": "The FF are vacationing in Transylvania, but the locals tell them to stay out of the forest, for it's the home of Diablo.&nbsp; The FF investigate and come to a castle, only to be warned away by a man named Baron Hugo, the mayor of the territory, who fills them in on Diablo's past.&nbsp; He was an \"evil alchemist,\" searching for a way to prolong human life, but was sealed away in this castle 100 years ago.&nbsp; They think he still may be alive, waiting for some way of escape.\n\nThat night, at the mayor's house, Ben awakens to a strange voice, beckoning him to the castle, into a crypt, and finally to shatter a stone slab, which <i>frees Diablo</i>!&nbsp; In the morning, after the rest of the FF awaken and find Ben gone, they follow his trail right to Diablo, but they find he's been transformed to become more human-like by a potion, and in return, he's agreed to serve Diablo for one year, at the end of which he'll receive the <i>rest</i> of it and revert back to being human, allowing him to marry Alicia.&nbsp; The others attack, not believing that Ben's loyalty could be bought so easily, but seeing that Ben means it, they depart, but not before Reed sneaks out one of Diablo's beakers of potion for study.\n\nSoon, the news spreads about the wonders of the Transylvanian alchemist and his \"miracle potions.\"&nbsp; With the Thing at his side, he is sought after worldwide and puts his fame to use, even selling potions that transform entire deserts into lush tropical gardens.&nbsp; The money he makes allows him to construct a protective dome around his HQ that even bombs cannot penetrate.\n\nBut back in a lab owned by Baron Hugo, Reed discovers that Diablo's formula is a fraud - \"it means no good can come of any of his potions.&nbsp; They can cause nothing but <i>harm</i>!&nbsp; Harm to Ben - and to the entire world!\"&nbsp; But what can they do?&nbsp; He's broken no laws!&nbsp; Baron Hugo informs them this is precisely why he was locked away in the castle in the first place.&nbsp; But now, with all this money, a private army, and the Thing at his disposal, he is only biding his time before he decides to strike, and \"the world will be his!\"\n\nBut Ben is even now learning that the potion he was given is not permanent, reverting to the Thing, which angers him enough to turn against Diablo, before being hit with a potion that puts him into temporary suspended animation.&nbsp; But the rest of the world is only now discovering the same thing - all of Diablo's wonderful potions are only temporary - everything is a hoax!\n\nThe rest of the FF advance on the castle, and a couple of pages of battle action ensue.&nbsp; Sue turns Diablo invisible so he cannot command his troops, and they can't see him and almost trample him.&nbsp; But eventually, the trio finds Ben encased in a tube that even Johnny's flame cannot penetrate, and while they're trying, Diablo appears (because Sue stopped focusing on him) and they all soon join Ben in their own tubes.\n\nBut by this time, Ben awakens, and he smashes out of his tube the old-fashioned way.&nbsp; He then chases Diablo, hurling one thing after another, until Diablo heads back to the original crypt, \"the one place where he has known safety and security for many long decades.\"&nbsp; The Thing seals him in so hard, the entire castle begins to crumble inward, shattering the tubes of his partners, and they take shelter inside of one of Sue's force fields.&nbsp; Ben is able to provide a way out, and they flee the collapsing structure.&nbsp; Johnny then melts it down to seal him in for good!",
+  "grade_one_liner": "FIXME - write something",
+  "subtitle": "FIXME - write something",
+  "review_text": "Wow, this tale was a slog to get through.&nbsp; This being the first time I had ever read it, I confess I was not aware of the character's past, and now that I <i>have</i> read it, I can see why he never played much of a role as a serious threat to the FF.&nbsp; In one issue, he is rescued, takes the world by storm and then is exposed as a fraud.&nbsp; From this point on, the entire world knows this, so there won't be any opportunity to build his army like he tried to do here.\n\nThis issue obviously takes place over the course of a good long time, as \"days\" were mentioned in the narrative more than once.&nbsp; Curious that it took so long for Reed to uncover the flaw in the stolen potion, giving Diablo time to show himself to the world and deliver so many promises, even to the point where he was sought out by people from all over the world.&nbsp; All that would have taken a great deal of time, particularly in the early 1960s, where information flowed so much slower than it does today.&nbsp; But Reed's analysis seemed to drag out a good while.\n\nBen's fickleness about his transformation seemed overdone also - would he really abandon his friends so quickly and swear allegiance to a guy he just met for an entire year simply because of the promise of one potion?&nbsp; I'm sorry, but I don't buy it.&nbsp; I know he badly wants to be human, but his mind seems to go back and forth - in one moment he desperately wants to be normal again, and in the other, he fears that Alicia only likes him <i>as</i> the Thing.&nbsp; His allegiance to Diablo struck me as artificial and soured the rest of the story.\n\nAnd who goes on vacation to Transylvania by the way?&nbsp; Only to toss it all away and explore a forest and get lost in it?&nbsp; Only the FF apparently!\n\n[BOTTOM_LINE]\nThe \"menace\" of Diablo was <i>way</i> overstated in this volume, and I found I was losing interest in it quickly.&nbsp; It was readable, but not much more than that.",
+  "highlight": "FIXME - write something"
 }

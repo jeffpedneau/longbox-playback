@@ -13,9 +13,34 @@
   "release_week": 24,
   "cover_month": 9,
   "cover_year": 1964,
+  "review_date": "2023-07-28",
   "public_date": "2027-10-01",
   "weight": 0.33,
   "character": 10,
-  "grade": 0,
-  "story_title": "The Lady From Nowhere!"
+  "grade": 1.8,
+  "story_title": "The Lady From Nowhere!",
+  "appearances": [
+    {
+      "code": "notes",
+      "types": ["first", "villain"],
+      "note": "Zota of Pergamum"
+    },
+    {
+      "code": "notes",
+      "note": "Cleopatra"
+    }
+  ],
+  "creators": {
+    "writers": ["stan"],
+    "pencils": ["ditko"],
+    "inkers": ["roussos"],
+    "cover": ["ayers", "ditko", "roussos", "goldberg"],
+    "notes": ["Inker credited as 'Geo. Bell'"]
+  },
+  "cover_link": "https://static.wikia.nocookie.net/marveldatabase/images/7/7b/Strange_Tales_Vol_1_124.jpg",
+  "plot_summary": "Dr. Strange is out having a supposedly-relaxing flight (at midnight) over town, but a strange \"mystic vapor\" passes him, and he <i>must</i> investigate.&nbsp; It leads him to a girl, apparently caught in its spell.&nbsp; He leads her back to his Greenwich Village lab, and after an examination, decides to seek permission from the Ancient One to travel back in time, as it appears she does not belong to this time period.&nbsp; He agrees to send him (still in his ectoplasmic form), but he must return before a nearby candle burns itself out, or else he'll be trapped in the past forever.\n\nAnd in the ancient past, we're introduced to Zota, and after a brief battle, Strange overwhelms him and commands him to free all his prisoners.&nbsp; He starts to return to the present, but he's too late - the candle has burned out.&nbsp; He's trapped, but finally remembers his amulet.&nbsp; The eye sheds just enough of a temporal light to lead him back.\n\nTurns out that the girl scorned Zota, so she was sent into the future, but now she can be returned.&nbsp; It is <i>Cleopatra</i>, Queen of the Nile!&nbsp; She is returned to go back to Antony, back so that the \"centuries claim their own!\"",
+  "grade_one_liner": "FIXME - write something",
+  "subtitle": "FIXME - write something",
+  "review_text": "Wow, this issue was almost as bad as the one a couple of months ago.&nbsp; Strange doesn't even get more than a <i>single panel</i> of relaxation before he has to take off on another mission, with a mysterious vapor that just <i>happens</i> to lead him to a woman out of time who turns out in the \"big reveal\" at the end to be none other than Cleopatra!&nbsp; Zota is introduced and dispatched in only about 12 panels (leaving us no time at all to even care about the character or even wonder who the heck he is), and the time limit of the burning candle is the essence of arbitrariness.&nbsp; It's a dreadful story that no creator could be proud of.\n\nHowever, the story escapes a lower grade simply because it's fortuitous that Strange ran into Cleopatra here and was able to send her back, or else she could <i>never</i> have later participated in the events of [LINK:1963:TOS_44_iron0|TOS #44] (published about a year earlier) involving Iron Man and the Mad Pharaoh!\n\n[BOTTOM_LINE]\nI stated a couple of issues ago that the Dr. Strange half of <i>Strange Tales</i> \"is fast descending into the story I dread most reading every month.\"&nbsp; We got a break last month, with Loki stepping in, but by and large, I'm telling you - more stories like this will do nothing to change that impression!&nbsp; I remain befuddled as to what people saw in this character that allowed him to continue to consume story pages that mostly amount to nothing!",
+  "highlight": "FIXME - write something"
 }

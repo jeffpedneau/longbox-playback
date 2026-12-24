@@ -13,9 +13,32 @@
   "release_week": 24,
   "cover_month": 9,
   "cover_year": 1964,
+  "review_date": "2023-07-28",
   "public_date": "2027-09-29",
   "weight": 0.75,
   "character": 13,
-  "grade": 0,
-  "story_title": "Paste-Pot Pete"
+  "grade": 2.5,
+  "story_title": "Paste-Pot Pete",
+  "appearances": [
+    {
+      "code": "trapster",
+      "types": ["villain"],
+      "note": "as Paste-Pot Pete"
+    },
+    {
+      "code": "dorrieevans"
+    }
+  ],
+  "creators": {
+    "writers": ["stan"],
+    "pencils": ["ayers"],
+    "inkers": ["reinman_paul"],
+    "cover": ["ayers", "ditko", "roussos", "goldberg"]
+  },
+  "cover_link": "https://static.wikia.nocookie.net/marveldatabase/images/7/7b/Strange_Tales_Vol_1_124.jpg",
+  "plot_summary": "The Thing arrives at Johnny's house to deliver some news, and the two spend a page fighting (including Ben lifting up the side of the house) before he finally gets to it.&nbsp; Johnny's old enemy Paste-Pot Pete was paroled from prison because of the help he gave to the Avengers (see [LINK:1964:AVEN_6|AVEN #6|2027-08-13]).&nbsp; Johnny doesn't seem to care.\n\nBut what they don't know is that Pete himself is watching them.&nbsp; He got out of prison and rented a \"fully-equipped vacant glue factory\" (say <i>what</i>?) so that he could improve and expand upon his arsenal.&nbsp; He'll never again be viewed as a \"clown!\"&nbsp; (<i>Heh, except for that moniker of course</i>!)&nbsp; He waits until Johnny has left home and attacks the Thing, and even though he has a temporary advantage, it's clear the Thing does not take him seriously.&nbsp; The emergency signal is sent to Johnny to come to the aid of the Thing, and he has to leave his bowling date with Dorrie Evans again, who is <i>not</i> happy about it!\n\nPete holds Ben stuck to a wall at the rented glue factory, where Johnny finds him, only to be stopped with asbestos glue and chemical foam spray.&nbsp; But Ben finally shatters the wall he's stuck to, and the pair soon make short work of Pete, and as the Thing approaches, he says \"Now <i>look, </i>Torch!&nbsp; I know my rights!&nbsp; I'm a menace to society and it's your duty to call the <i>police</i> to take me away!&nbsp; You've <i>got</i> to do it!&nbsp; You can't leave me alone with the <i>Thing</i>!\"\n\nJohnny returns to Dorrie to continue his bowling....",
+  "grade_one_liner": "FIXME - write something",
+  "subtitle": "FIXME - write something",
+  "review_text": "Oh wow, talk about being out of ideas!&nbsp; This is a classic case of just filling story pages with not much more than utter silliness.&nbsp; Paste-Pot Pete goes out of his way to make people take him more seriously, and in the end, he literally begs the Torch to take him back to prison with a speech that belies any trace of seriousness.\n\nAnd I just love the fact that a \"vacant glue factory\" is around whenever you need to rent one!&nbsp; Come <i>on</i> now!&nbsp; Aside from the absurdity of one just <i>happening</i> to be available, how can one guy, fresh out of prison, afford to rent an <i>entire factory</i>?&nbsp; I'm speechless here....however, it's kind of funny also, heh, and for that alone, I award it an extra half-grade.\n\n[BOTTOM_LINE]\nIt seems this tale is almost <i>intentionally</i> not meant to be taken seriously, and in the end, represents the very essence of vacant plotting and page-filling fluff.",
+  "highlight": "FIXME - write something"
 }

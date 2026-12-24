@@ -13,9 +13,38 @@
   "release_week": 24,
   "cover_month": 9,
   "cover_year": 1964,
+  "review_date": "2023-07-29",
   "public_date": "2027-10-04",
   "weight": 0.75,
   "character": 8,
-  "grade": 0,
-  "story_title": "Hawkeye, the Marksman!"
+  "grade": 6,
+  "story_title": "Hawkeye, the Marksman!",
+  "appearances": [
+    {
+      "code": "clintbarton",
+      "types": ["villain"],
+      "milestone": [
+        { "type": "first" }
+      ]
+    },
+    {
+      "code": "blackwidow",
+      "types": ["villain"]
+    }
+  ],
+  "creators": {
+    "writers": ["stan"],
+    "pencils": ["heck"],
+    "inkers": ["heck"],
+    "cover": ["heck"]
+  },
+  "cover_link": "https://static.wikia.nocookie.net/marveldatabase/images/2/2b/Tales_of_Suspense_Vol_1_57.jpg",
+  "plot_summary": "Happy asks Iron Man to get Tony Stark to put in a good word for him with Pepper, but when Tony does, Pepper thinks he's asking <i>her</i> out, so the two of them go to Coney Island and see a guy named Hawkeye the Marksman.&nbsp; But an accident involving the carnival's pinwheel draws out Iron Man to rescue the people on the ride, leaving Hawkeye's act ignored, which angers him.\n\nHawkeye thinks Iron Man is nothing but a bunch of gimmicks.&nbsp; <i>He</i> can do that too!&nbsp; The narrative reads: \"And so, we are about to witness the creation of one of the most startling arch-villains of all time!\"&nbsp; He goes back to his basement workshop and devises a costume, filled with trick arrows.&nbsp; He then goes out to test his mettle by stealing the loot of a criminal who just robbed a jewelry store, saying in the process, at the top of page 6 - \"What a <i>thrill</i>!!&nbsp; I feel as though the destiny of the entire city below me is in my powerful gloved hands!\" (<i>oops</i>, since he wears no gloves - this is called out by Jim Tapson in his letter printed in TOS #61, and I'm sure he wasn't the only one!)\n\nBut when the criminal flees the scene, Hawkeye is seen by the police, who think <i>he</i> robbed the store, and he has to flee, but he's picked up by a woman in a car, who is none other than the Black Widow herself!&nbsp; He may be just the ally she is seeking, and she takes him to a \"luxurious suburb, just outside the city\" into a \"lavishly furnished estate\" where she even has a \"subterranean laboratory.\"&nbsp; (<i>Whoa</i>, where did she <i>get</i> all this stuff?&nbsp; There was no hint of all this wealth in her previous appearance in [LINK:1964:TOS_53_iron0|TOS #53|2027-06-13], though she <i>did</i> apparently get away.&nbsp; She at least provides a hint that she's only renting, and that it came from her \"Communists masters.\")&nbsp; She wants to equip him so he can defeat her enemy Iron Man, suggesting that she could love a man who could do that!\n\nHawkeye soon arrives at one of Stark's factories and causes havoc enough to draw out Iron Man, whom he hits with an arrow coated with a rusting agent.&nbsp; He has to change his armor before heading out again to track Hawkeye down, now heading for the airport.&nbsp; And while Hawkeye puts up a fight, the outcome is never truly in doubt, or so Iron Man thinks, but as he turns away, Hawkeye aims his \"demolition blast\" arrow, but it does nothing but deflect off the armor, deflecting instead toward the watching Black Widow, injuring her.\n\nHawkeye is horrified and tries to rush her to her waiting boat.&nbsp; He heads out into the fog, with Iron Man not able to get airborne to stop them for fear of endangering the nearby planes taking off and landing.",
+  "grade_one_liner": "FIXME - write something",
+  "subtitle": "FIXME - write something",
+  "review_text": "A tricky one to grade, seeing as how Hawkeye was, at least for the readers of the day, just another \"arch-villain\" pitted up against Iron Man.&nbsp; But for those of us coming along years later, knowing what we know now about Hawkeye (and the Black Widow for that matter), it's a decent introductory tale for someone who goes onto become one of the most notable long-standing members of the Avengers (and by the time another year goes by will become one of \"Cap's Kooky Quartet\").\n\nTrying to look at this story solely on its own merit though, the character did hold some degree of interest, not so much right at first, but as his preparation and arsenal grew, the interesting threat he posed as an Iron Man foe became formidable.&nbsp; And teamed with the Black Widow, backed by her \"Communist masters,\" the pair could indeed be a challenge for the Golden Avenger.\n\nThe characterization of Pepper, Happy and Tony did not hold much interest.&nbsp; It seems the only purpose the supporting characters have in this book is to try and develop a love triangle, and it doesn't really work for me.&nbsp; The 18 story pages are not enough to really allow for more than a cursory appearance before or after the main threat of the month (and I know those pages will soon be cut down even more here shortly, so that will be interesting).\n\n[BOTTOM_LINE]\nThe new character was intriguing, and I award it a mid-grade rating, fully admitting that it might have been subconsciously influenced by the knowledge of what Hawkeye ultimately becomes.&nbsp; His first appearance received about as much \"screen time\" as Shellhead himself did, and it worked fine for me.&nbsp; We're left wanting to know more, and hey, that's a great place to leave a reader, when it comes right down to it.\n\nAs for my own copy of this, I found it in a back-issue bin when I was in college in the early 80s, paying about a buck-and-a-half, kept it stored away safely until sometime in 2018, when I finally got it out, gave it a good pressing and submitted it to CGC, where it was returned with a grade of 4.5.&nbsp; In August, 2019, I sold it to the comic book store near me called <i>Comics to Astonish</i> for $350 (which was near market value at the time), netting me a total of roughly $270 after grading costs and so forth.&nbsp; Not a bad turnaround if you ask me!",
+  "side_note": [
+    "<b>Tales of the Watcher:&nbsp; </b>\"The Watcher's Power!\"\n\nA force known as the \"Space Pirates\" approach a world occupied only by the Watcher, whom they've heard of.&nbsp; Very powerful but not willing to lift a finger to stop them from doing whatever they like.&nbsp; After the Watcher confirms it, they are free to fire their \"delta-ray cannon\" at another nearby world, to plunder its gold and uranium.&nbsp; But their weapon suddenly melts!&nbsp; Lo and behold, the Watcher <i>intervenes</i>, sending them off to a \"primitive volcanic world - inhabited by savage metal beasts!\"\n\nBut why did the Watcher intervene?&nbsp; Because the planet they were about to attack was <i>his home planet</i>!&nbsp; He may not be allowed to interfere with the fate of others, but he sure as heck can save his own planet!\n\nAgain, the Watcher is described here as the \"most powerful being in the galaxy\" (I suppose they don't want us to forget that!)"
+  ],
+  "highlight": "FIXME - write something"
 }

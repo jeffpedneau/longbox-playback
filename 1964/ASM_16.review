@@ -13,8 +13,46 @@
   "release_week": 24,
   "cover_month": 9,
   "cover_year": 1964,
+  "review_date": "2023-07-26",
   "public_date": "2027-09-20",
   "weight": 1,
-  "grade": 0,
-  "story_title": "Duel with Daredevil"
+  "grade": 6.5,
+  "story_title": "Duel with Daredevil",
+  "appearances": [
+    {
+      "code": "mattmurdock"
+    },
+    {
+      "code": "karenpage"
+    },
+    {
+      "code": "foggy"
+    },
+    {
+      "code": "ringmaster",
+      "types": ["villain"]
+    },
+    {
+      "code": "circusofcrime",
+      "types": ["villain"]
+    },
+    {
+      "code": "maryjane",
+      "milestone": [
+        { "type": "named" }
+      ]
+    }
+  ],
+  "creators": {
+    "writers": ["stan"],
+    "pencils": ["ditko"],
+    "inkers": ["ditko"],
+    "cover": ["ditko", "goldberg"]
+  },
+  "cover_link": "https://static.wikia.nocookie.net/marveldatabase/images/2/2d/Amazing_Spider-Man_Vol_1_16.jpg",
+  "plot_summary": "Peter Parker is being hounded by Aunt May to call Mary Jane Watson, so much that he takes off to get in some web-slinging, just in time to spot a blind man about to be mugged by some thugs.&nbsp; Spider-Man makes short work of them, but it turns out that the blind man is none other than Matthew Murdock, who waits until Spidey leaves to become Daredevil and return to his law office, where he finds Foggy and Karen are about to head out to see the circus.\n\nBut wouldn't you know it, the circus is run by none other than the Ringmaster, there with his Circus of Crime (last seen in <i>Hulk</i> #3).&nbsp; He's advertising an appearance by Spider-Man, just to draw in a big crowd, but Peter sees the ad and thinks it would be good for his image to show up since the proceeds are going to charity.&nbsp; When Matt hears that Spider-Man will be there, he figures \"that should be interesting\" and agrees to go along.\n\nSpider-Man waits for his moment and then descends into view, to the cheers of the audience calling for him.&nbsp; The Ringmaster takes advantage of the situation and approaches him, using his hat's power of hypnosis to get him under his control, <i>and</i> that of the entire crowd - that is, all but one, the one who cannot <i>see</i> the swirling circles on the hat.&nbsp; And soon, Daredevil appears on the scene to investigate.\n\nWhen the Ringmaster sees that Daredevil has not fallen into a trance, he orders Spider-Man to attack.&nbsp; The next pages are devoted to the pair engaging, with Spider-Man being given orders by the Ringmaster to keep up the attack, while Daredevil uses the nearby circus apparatus to evade.&nbsp; Spider-Man keeps pausing, waiting for new instructions, which gives DD the edge.\n\nFinally, DD manages to get the Ringmaster's hat and aims it at Spidey to release the spell.&nbsp; But they forget about the rest of the Circus of Crime, and the Ringmaster orders them to attack the pair!&nbsp; DD hangs around long enough to see that \"Spider-Man needs <i>me</i> about as much as the Hulk needs vitamin pills!\" and goes back to his place as Matt Murdock while Spidey easily handles the Circus of Crime and then takes down Ringmaster, keeping his eyes closed to avoid another dose of his hat's hypnosis power.\n\nSpider-Man then uses the hat to free the audience, and Matt gives the Ringmaster his business card!&nbsp; Spidey swings away, his mind returning again to Aunt May, who he knows \"is probably waiting to nag me some more about dating that Mary Jane chick!\"",
+  "grade_one_liner": "FIXME - write something",
+  "subtitle": "FIXME - write something",
+  "review_text": "Not a riveting first meeting between Spider-Man and Daredevil, but a solid enough one.&nbsp; Ringmaster is a mostly lame character in the Marvel Universe, and he does nothing to change that impression here, but his role was merely to provide the catalyst that resulted in the pair having to battle, not to mention showcasing Daredevil's ability to avoid being controlled by his hypnosis hat.&nbsp; We get a brief battle between the two heroes as a result of Spider-Man <i>not</i> being able to resist the Ringmaster's power, with DD acknowledging how formidable Spider-Man would have been as an opponent, had he been able to think for himself.\n\nI liked the fact that DD played his role of freeing Spider-Man and then essentially stepped aside, \"watching\" from the sidelines to allow Spider-Man to do his thing, complete with the witty comebacks that are his trademark.&nbsp; This <i>is</i> the <i>Amazing Spider-Man</i> after all, and he did shine here, easily making short work of the Circus of Crime, never leaving much doubt as to the final outcome.\n\n[BOTTOM_LINE]\nThe clear objective here by Marvel was to use the popularity of Spider-Man to get their relatively new character in front of people, hoping to drum up some cross sales (which likely worked).&nbsp; It was a solid enough first meeting, not overdone, and in no way robbing the main character of his starring role.\n\nNote that Mary Jane is given a first name here, having only been mentioned before (in the previous issue) as the niece of neighbor Mrs. Watson.\n\nNote also the use of the name \"Spidey\" right on the cover.&nbsp; It seems that name has been formally embraced by all comers.",
+  "highlight": "FIXME - write something"
 }
