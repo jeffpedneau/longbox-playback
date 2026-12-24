@@ -17,28 +17,40 @@
   "character": 0,
   "grade": 0,
   "assets": {
+    "Avengers5mistake": {
+      "location": "left",
+      "width": "43%"
+    },
     "BullpenPhotos1": {
       "location": "left",
-      "width": "12%"
+      "width": "11%"
     },
     "BullpenPhotos2": {
       "location": "right",
-      "width": "12%"
+      "width": "11%"
     },
     "HulkInAstonish": {
       "location": "right",
-      "width": "12%"
+      "width": "11%"
+    },
+    "HulkIsComing": {
+      "location": "right",
+      "width": "42%"
+    },
+    "HulkRegularFeature": {
+      "location": "left",
+      "width": "14%"
     },
     "MarvelTalesMyCopy": {
       "location": "left",
-      "width": "12%"
+      "width": "16%"
     }
   },
-  "plot_summary": "[ASSET: left | MarvelTalesMyCopy | width=12%] [ASSET: right | HulkInAstonish | width=12%] Note that the month also featured the first <i>Marvel Tales</i> annual, but it was all reprints and so is not included here (though I did own a very low-grade copy -- that you can see on the left -- which I bought when I was in college back in the mid-1980s and later sold for $75 on eBay in September 2022, netting me over $60).\n[BR]\n[BR] Interesting that the last page of the annual (shown to the right) already has the Hulk appearing in <i>Tales to Astonish</i>, even though that does not officially begin until <i>next month</i>.&nbsp; (However, we'll give them a pass on this because the Hulk actually <i>did</i> appear as a guest start in <i>this</i> month's issue.)\n\n[ASSET: left | BullpenPhotos1 | width=12%] [ASSET: right | BullpenPhotos2 | width=12%] The book was also notable for containing photos of most of the Marvel bullpen (though the Announcements section of FF #32 points out that those reproduced a bit \"muddy\" and that they'll try again soon).",
+  "plot_summary": "[ASSET: left | HulkRegularFeature | width=14%] [ASSET: right | HulkIsComing | width=42%] This month's <i>Tales to Astonish</i> had a full-page ad pointing out that the Hulk would begin appearing regularly every month as a secondary feature behind Giant-Man and the Wasp (and they give a preview of the book's new logo).\n[BR]\n[BR] Naturally, just that <i>one</i> announcement of this wasn't enough, since this news was also trumpeted from the <b>Special Announcements</b> as well (as you can see on the right, from [LINK:1964:ASM_16|ASM #16|2027-09-20]).\n\nAnother similar announcement was that the <b>Thing</b> would join the Human Torch in his regular feature as part of <i>Strange Tales</i> (and that the Doctor Strange feature would remain unaffected).\n\n[DIVIDER]\n[ASSET: left | MarvelTalesMyCopy | width=16%] [ASSET: right | HulkInAstonish | width=11%] This month also featured the first <i>Marvel Tales</i> annual, but it was all reprints and so is not reviewed (though I did own a very low-grade copy -- that you can see on the left -- which I bought when I was in college back in the mid-1980s and later sold for $75 on eBay in September 2022, netting me over $60).\n[BR]\n[BR] Interesting that the last page of the annual (shown to the right) already has the Hulk appearing in <i>Tales to Astonish</i>, even though that does not officially begin until <i>next month</i>, as I already showed above.&nbsp; (However, we'll give them a pass on this because the Hulk actually <i>did</i> appear as a guest start in <i>this</i> month's issue.)\n\n[ASSET: left | BullpenPhotos1 | width=11%] [ASSET: right | BullpenPhotos2 | width=11%] The book was also notable for containing photos of most of the Marvel bullpen.\n[BR]\n[BR] Later, however, the <b>Announcements</b> section of FF #32 points out that those reproduced a bit \"muddy\" and that they'll try again soon...\n\n[DIVIDER]\n[ASSET: left | Avengers5mistake | width=43%] As always, Marvel is not above making a boneheaded mistake even in their announcements, as you can see here from the letters page of [LINK:1964:FF_30|FF #30|2027-09-26], where they erroneously plug Avengers issue [SPAN: severity=error; fonttype=bold; text=5] (instead of issue <b>7</b> that I'm sure they <i>actually</i> meant)!",
   "meanwhile": {
     "table": [
       { "title": "Kid Colt Outlaw", "issue": "118" },
-      { "title": "Marvel Tales (vol. 2)", "issue": "1", "comment": "(reprint title -- see note below)" },
+      { "title": "Marvel Tales (vol. 2)", "issue": "1", "comment": "first reprint title -- see notes below" },
       { "title": "Millie the Model Comics", "issue": "122" },
       { "title": "Modeling With Millie", "issue": "32" },
       { "title": "Patsy Walker", "issue": "116" },
