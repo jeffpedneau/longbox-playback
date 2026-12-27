@@ -1580,7 +1580,7 @@
       "release_month": 9,
       "release_year": 1963,
       "public_date": "2027-01-26",
-      "weight": 0.5,
+      "weight": 0.6,
       "character": 12,
       "grade": 5
     },
@@ -1594,7 +1594,7 @@
       "release_month": 9,
       "release_year": 1963,
       "public_date": "2027-01-28",
-      "weight": 0.33,
+      "weight": 0.4,
       "character": 10,
       "grade": 5.5
     },
@@ -1697,7 +1697,7 @@
       "release_month": 10,
       "release_year": 1963,
       "public_date": "2027-02-20",
-      "weight": 0.5,
+      "weight": 0.6,
       "character": 12,
       "grade": 1.5
     },
@@ -1711,7 +1711,7 @@
       "release_month": 10,
       "release_year": 1963,
       "public_date": "2027-02-22",
-      "weight": 0.33,
+      "weight": 0.4,
       "character": 10,
       "grade": 2
     },
@@ -1823,7 +1823,7 @@
       "release_month": 11,
       "release_year": 1963,
       "public_date": "2027-03-19",
-      "weight": 0.5,
+      "weight": 0.6,
       "character": 12,
       "grade": 1.8
     },
@@ -1837,7 +1837,7 @@
       "release_month": 11,
       "release_year": 1963,
       "public_date": "2027-03-21",
-      "weight": 0.33,
+      "weight": 0.4,
       "character": 10,
       "grade": 1.8
     },
@@ -1925,7 +1925,7 @@
       "release_month": 12,
       "release_year": 1963,
       "public_date": "2027-04-11",
-      "weight": 0.5,
+      "weight": 0.6,
       "character": 12,
       "grade": 2.5
     },
@@ -1939,7 +1939,7 @@
       "release_month": 12,
       "release_year": 1963,
       "public_date": "2027-04-13",
-      "weight": 0.33,
+      "weight": 0.4,
       "character": 10,
       "grade": 3
     },
@@ -2063,7 +2063,7 @@
       "release_month": 1,
       "release_year": 1964,
       "public_date": "2027-05-13",
-      "weight": 0.5,
+      "weight": 0.6,
       "character": 12,
       "grade": 1.5
     },
@@ -2077,7 +2077,7 @@
       "release_month": 1,
       "release_year": 1964,
       "public_date": "2027-05-15",
-      "weight": 0.33,
+      "weight": 0.4,
       "character": 10,
       "grade": 3.5
     },
@@ -2177,7 +2177,7 @@
       "release_month": 2,
       "release_year": 1964,
       "public_date": "2027-06-08",
-      "weight": 0.5,
+      "weight": 0.6,
       "character": 12,
       "grade": 5
     },
@@ -2191,7 +2191,7 @@
       "release_month": 2,
       "release_year": 1964,
       "public_date": "2027-06-10",
-      "weight": 0.33,
+      "weight": 0.4,
       "character": 10,
       "grade": 2.5
     },
@@ -2303,7 +2303,7 @@
       "release_month": 3,
       "release_year": 1964,
       "public_date": "2027-07-07",
-      "weight": 0.5,
+      "weight": 0.6,
       "character": 12,
       "grade": 1.8
     },
@@ -2317,7 +2317,7 @@
       "release_month": 3,
       "release_year": 1964,
       "public_date": "2027-07-09",
-      "weight": 0.33,
+      "weight": 0.4,
       "character": 10,
       "grade": 2
     },
@@ -2417,7 +2417,7 @@
       "release_month": 4,
       "release_year": 1964,
       "public_date": "2027-08-02",
-      "weight": 0.5,
+      "weight": 0.6,
       "character": 12,
       "grade": 2
     },
@@ -2431,7 +2431,7 @@
       "release_month": 4,
       "release_year": 1964,
       "public_date": "2027-08-04",
-      "weight": 0.33,
+      "weight": 0.4,
       "character": 10,
       "grade": 1.5
     },
@@ -2543,7 +2543,7 @@
       "release_month": 5,
       "release_year": 1964,
       "public_date": "2027-08-31",
-      "weight": 0.5,
+      "weight": 0.6,
       "character": 12,
       "grade": 3
     },
@@ -2557,7 +2557,7 @@
       "release_month": 5,
       "release_year": 1964,
       "public_date": "2027-09-02",
-      "weight": 0.33,
+      "weight": 0.4,
       "character": 10,
       "grade": 6.5
     },
@@ -2680,7 +2680,7 @@
       "release_month": 6,
       "release_year": 1964,
       "public_date": "2027-09-29",
-      "weight": 0.75,
+      "weight": 0.6,
       "character": 13,
       "grade": 2.5
     },
@@ -2694,7 +2694,7 @@
       "release_month": 6,
       "release_year": 1964,
       "public_date": "2027-10-01",
-      "weight": 0.33,
+      "weight": 0.4,
       "character": 10,
       "grade": 1.8
     },
